@@ -25,7 +25,7 @@ First of all machines, you'll need to craft yourself some mycelium to craft the 
 
 <img width="359" height="172" alt="Capture d&#39;écran 2026-10-19 132113" src="https://github.com/user-attachments/assets/5b085729-648a-4553-a92b-f6553fcbce54" />
 
-<img width="360" height="174" alt="Capture d&#39;écran 2026-10-19 131518" src="https://github.com/user-attachments/assets/14626b4c-3a81-4c2a-af77-c1e64ddf12d2" />
+<img width="359" height="171" alt="Capture d&#39;écran 2026-10-19 131513" src="https://github.com/user-attachments/assets/ed60b0f9-6282-4dde-ae62-d87bf3071eb7" />
 
 
 
