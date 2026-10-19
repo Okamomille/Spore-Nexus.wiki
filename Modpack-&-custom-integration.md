@@ -110,6 +110,8 @@ At every startup the mod writes a pack to `config/sporenexus/generated_pack/` an
 
 **Do not edit this folder**: it is deleted and rewritten at each launch. Put your changes in `custom_mushrooms.json` and `config/sporenexus/textures/` instead. Looking at the generated files is useful to understand what the mod did.
 
+**Removing** a mushroom from the config or **changing** it's `id` **WILL DELETE IT** from the game and player inventory.
+
 Names are generated in English only (other languages fall back to English).
 
 
